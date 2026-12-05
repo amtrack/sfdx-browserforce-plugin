@@ -66,7 +66,7 @@
   "scripts": {
     "build": "rm -rf lib && tsc -p . && oclif manifest && oclif readme && npm run generate:schema",
     "develop": "bash scripts/develop.sh",
-    "format": "npx prettier --write \"+(src|test)/**/*.+(ts|js|json)\"",
+    "format": "prettier --write .",
     "generate:docs": "npm run build && bash scripts/generate-docs.sh",
     "generate:plugin": "npx --yes hygen plugin new",
     "generate:schema": "node --loader ts-node/esm --no-warnings=ExperimentalWarning scripts/generate-schema.ts",
@@ -74,6 +74,6 @@
     "prepare": "npm run build",
     "test": "tsc -p test && nyc --reporter=lcov --reporter=text mocha \"test/**/*.test.ts\" \"src/**/*.test.ts\"",
     "test:e2e": "tsc -p test && mocha --slow 30s --timeout 2m --file test/e2e-setup.ts \"test/**/*.e2e-spec.ts\" \"src/**/*.e2e-spec.ts\"",
-    "test:format": "npx prettier --check \"+(src|test)/**/*.+(ts|js|json)\""
+    "test:format": "prettier --check ."
   }
 }
