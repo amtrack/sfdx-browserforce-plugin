@@ -11,7 +11,7 @@
     "@salesforce/dev-scripts",
     "@salesforce/prettier-config"
   ],
-  "duplicates": {
+  "duplication": {
     "ignore": ["test/**/*.ts", "src/**/*.e2e-spec.ts"]
   },
   "rules": {}
